@@ -72,14 +72,9 @@ CometAPI is an AI API aggregator that consolidates access to 500+ models from mu
 
 Everything profiled for CometAPI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/cometapi/](https://apis.io/providers/cometapi/)** — or go straight to one of the APIs or properties below.
 
-### APIs (6)
+### APIs (1)
 
-- [CometAPI Audio API](https://apis.io/apis/cometapi/cometapi-audio-api/) — Speech synthesis, transcription, and translation.
-- [CometAPI Embeddings API](https://apis.io/apis/cometapi/cometapi-embeddings-api/) — Vector embeddings for retrieval and similarity.
-- [CometAPI Images API](https://apis.io/apis/cometapi/cometapi-images-api/) — Text-to-image and image-to-image generation.
 - [CometAPI Models API](https://apis.io/apis/cometapi/cometapi-models-api/) — List of supported models routable by CometAPI.
-- [CometAPI Video API](https://apis.io/apis/cometapi/cometapi-video-api/) — Text-to-video, image-to-video, and video extension.
-- [CometAPI Chat Completions API](https://apis.io/apis/cometapi/cometapi-chat-completions-api/) — Chat completions across LLM providers.
 
 ### Published properties
 
@@ -89,13 +84,14 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Cometapi Agentic Access](https://apis.io/agentic-access/cometapi/cometapi-agentic-access/)
+- [CometAPI Agentic Access](https://apis.io/agentic-access/cometapi/cometapi-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (2)
 
 The data models the API reads and writes.
 
 - [CometAPI Chat Completion Response](https://apis.io/schemas/cometapi/cometapi-chat-completion/)
+- [Pricing](https://apis.io/schemas/cometapi/cometapi-pricing/)
 
 #### JSON-LD (1)
 
@@ -126,27 +122,27 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Cometapi Authentication](https://apis.io/security/cometapi/cometapi-authentication/)
-- [Cometapi Domain Security](https://apis.io/security/cometapi/cometapi-domain-security/)
-- [Cometapi Trust Center](https://apis.io/security/cometapi/cometapi-trust-center/)
+- [CometAPI Authentication](https://apis.io/security/cometapi/cometapi-authentication/)
+- [CometAPI Domain Security](https://apis.io/security/cometapi/cometapi-domain-security/)
+- [CometAPI Trust Center](https://apis.io/security/cometapi/cometapi-trust-center/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Cometapi Plans Pricing](https://apis.io/plans/cometapi/cometapi-plans-pricing/)
+- [CometAPI Plans Pricing](https://apis.io/plans/cometapi/cometapi-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Cometapi Rate Limits](https://apis.io/rate-limits/cometapi/cometapi-rate-limits/)
+- [CometAPI Rate Limits](https://apis.io/rate-limits/cometapi/cometapi-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Cometapi Finops](https://apis.io/finops/cometapi/cometapi-finops/)
+- [CometAPI Finops](https://apis.io/finops/cometapi/cometapi-finops/)
 
 ## Where to find this API
 
@@ -154,48 +150,57 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.cometapi.com/)
 - [Documentation](https://apidoc.cometapi.com/)
-- [Getting started](https://apidoc.cometapi.com/how-to-use-cometapi-1792005m0)
+- [Getting started](https://apidoc.cometapi.com/overview/quick-start)
+- [API reference](https://apidoc.cometapi.com)
 - [Blog](https://www.cometapi.com/blog)
 - [GitHub](https://github.com/CometAPI-dev)
+- [Status](https://status.cometapi.com/status/models)
 
 ## API Evangelist rating
 
-**Kin Score 31.0** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 31.1** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 52.8 |
+| Contract quality | 55.1 |
 | Contract governance | 13.6 |
-| Operational transparency | 10.5 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 15.8 |
+| Access clarity | 12.8 |
 
-**Agent readiness 17.9** — agent-aware
+**Agent readiness 25.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
-| Reversibility Documented | — |
+| Reversibility Documented | na |
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
+| Idempotency | na |
 | Error Semantics | — |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
-| Dry Run Mode | — |
+| Dry Run Mode | na |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 20.0** — AI & Biometrics
+**Regulatory alignment 14.5** — AI & Biometrics
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/cometapi/](https://apis.io/providers/cometapi/).
 
