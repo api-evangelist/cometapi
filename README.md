@@ -152,7 +152,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://apidoc.cometapi.com/)
 - [Getting started](https://apidoc.cometapi.com/overview/quick-start)
 - [API reference](https://apidoc.cometapi.com)
+- [Pricing](https://www.cometapi.com/pricing/)
+- [Support](https://www.cometapi.com/support/)
 - [Blog](https://www.cometapi.com/blog)
+- [Terms of service](https://www.cometapi.com/terms)
+- [Privacy policy](https://www.cometapi.com/privacy-policy/)
 - [GitHub](https://github.com/CometAPI-dev)
 - [Status](https://status.cometapi.com/status/models)
 
